@@ -1,0 +1,10 @@
+# Este es un Wiki!
+
+### Algunos vínculos útiles
+
+#### Para el trabajo con [d3.js](https://d3js.org/)
+
+- [Introducción a D3.js](https://gist.github.com/tomascot/6651250)
+- [Tutorial: D3: Introducción al desarrollo de visualizaciones de datos interactivas para la web](https://beta.observablehq.com/@dealarcon/tutorial-de-d3)
+- [Tutorial de D3 en Español](http://gcoch.github.io/D3-tutorial/)
+- [Tutorial D3.JS | Explicación básica de funcionalidades](http://dtimb.ismy.band/devcrew/pages/view/339/tutorial-d3js-explicacion-basica-de-funcionalidades)
